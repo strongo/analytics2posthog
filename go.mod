@@ -2,7 +2,7 @@ module github.com/strongo/analytics2posthog
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/posthog/posthog-go v1.44.1
