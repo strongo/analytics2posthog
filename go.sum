@@ -18,8 +18,8 @@ github.com/posthog/posthog-go v1.44.1 h1:0EWi9vEXwW0u6NGtCYArOsPGPLiFuMFLyvTs+7a
 github.com/posthog/posthog-go v1.44.1/go.mod h1:rN0C9Urenhytgo3KQ/QVorGkyGfpouquDTSs2Ujzr+g=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
-github.com/strongo/analytics v0.2.13 h1:PX6hryuEebeiDjbJcTVUZkgKilaRCjcK7e2qYfkICoE=
-github.com/strongo/analytics v0.2.13/go.mod h1:W4aWOQ2crlGOLsRncKxpoflfbNqkoXA8BR1XHdSI7/8=
+github.com/strongo/analytics v0.2.14 h1:qEKFbrw4qdONhk8+Dih+CWYleqoEwb96OF2vQuDEeHI=
+github.com/strongo/analytics v0.2.14/go.mod h1:3J8YN1msEH9uzVapEFsxdvTY5WM/okIOYVWmhYPQ0so=
 github.com/strongo/logus v0.4.9 h1:r2e5P96M3oqBCm1MyDrVSrixQaFaSIYnNJi6StFT/Ag=
 github.com/strongo/logus v0.4.9/go.mod h1:ylHN4tfT7HJVrC6gHje95QU1Yf8iF/9GfzMx0T0Y0Rs=
 github.com/xyproto/randomstring v1.0.5 h1:YtlWPoRdgMu3NZtP45drfy1GKoojuR7hmRcnhZqKjWU=
