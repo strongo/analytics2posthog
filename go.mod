@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/posthog/posthog-go v1.44.1
-	github.com/strongo/analytics v0.2.15
+	github.com/strongo/analytics v0.2.16
 )
 
 require (
