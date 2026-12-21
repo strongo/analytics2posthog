@@ -18,10 +18,10 @@ github.com/posthog/posthog-go v1.44.1 h1:0EWi9vEXwW0u6NGtCYArOsPGPLiFuMFLyvTs+7a
 github.com/posthog/posthog-go v1.44.1/go.mod h1:rN0C9Urenhytgo3KQ/QVorGkyGfpouquDTSs2Ujzr+g=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
-github.com/strongo/analytics v0.2.16 h1:Rx84/a5Z6JRP4V0zER9NNTubgmPmsYqDkLhCEbqBoIk=
-github.com/strongo/analytics v0.2.16/go.mod h1:/yn3X1wOe28ggXURijM4gpudgn4S3r3noqiwCbHohk0=
-github.com/strongo/logus v0.4.10 h1:OldDBPaluH2P+X+8k7CUxrF1RRt0MvR8DBrKELdEdcc=
-github.com/strongo/logus v0.4.10/go.mod h1:m34juQCRv76Rq9gHbdmkzTg5aBGdy1MjX6vvYSrF654=
+github.com/strongo/analytics v0.2.17 h1:g1vT9SAYCIyAzyRNjj99IdUwOeYJHyc7+89cVp5mdY8=
+github.com/strongo/analytics v0.2.17/go.mod h1:XTFm+LSQJSa8Lf/jSR5PxLCD0uDyhTSvHG/mVrZ9WTw=
+github.com/strongo/logus v0.4.11 h1:YNa7w7gEuk+MFu3315iQxapaw2iRsSlANnRNoHyPPls=
+github.com/strongo/logus v0.4.11/go.mod h1:m34juQCRv76Rq9gHbdmkzTg5aBGdy1MjX6vvYSrF654=
 github.com/xyproto/randomstring v1.0.5 h1:YtlWPoRdgMu3NZtP45drfy1GKoojuR7hmRcnhZqKjWU=
 github.com/xyproto/randomstring v1.0.5/go.mod h1:rgmS5DeNXLivK7YprL0pY+lTuhNQW3iGxZ18UQApw/E=
 golang.org/x/sys v0.21.0 h1:rF+pYz3DAGSQAxAu1CbC7catZg4ebC4UIeIhKxBZvws=

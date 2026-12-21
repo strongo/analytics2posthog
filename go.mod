@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/posthog/posthog-go v1.44.1
-	github.com/strongo/analytics v0.2.16
+	github.com/strongo/analytics v0.2.17
 )
 
 require (
@@ -15,7 +15,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/klauspost/compress v1.20.2 // indirect
-	github.com/strongo/logus v0.4.10 // indirect
+	github.com/strongo/logus v0.4.11 // indirect
 	golang.org/x/sys v0.21.0 // indirect
 	golang.org/x/text v0.21.0 // indirect
 )
