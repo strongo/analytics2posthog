@@ -17,5 +17,5 @@ require (
 	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/strongo/logus v0.4.11 // indirect
 	golang.org/x/sys v0.21.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
